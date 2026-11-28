@@ -6,6 +6,32 @@
     <description>Автоматический RSS-фид для импорта в Дзен</description>
     <language>ru</language>
     <item>
+      <title>Пост от 2026-11-28</title>
+      <link>https://anomnia.github.io/asya-social-autopost/articles/14366941939605138.html</link>
+      <guid isPermaLink="false">14366941939605138</guid>
+      <pubDate>Sat, 28 Nov 2026 12:09:02 +0000</pubDate>
+      <description>Пост от 2026-11-28</description>
+      <content:encoded><![CDATA[<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Пост от 2026-11-28</title>
+</head>
+<body>
+<article>
+<h1>Пост от 2026-11-28</h1>
+<time datetime="2026-11-28T12:09:02+00:00">2026-11-28</time>
+<p><video src="https://anomnia.github.io/asya-social-autopost/media/14366941939605138/379.mp4" controls style="max-width:100%;height:auto;"></video></p>
+<p><video src="https://anomnia.github.io/asya-social-autopost/media/14366941939605138/380.mp4" controls style="max-width:100%;height:auto;"></video></p>
+<p>Пост от 2026-11-28</p>
+</article>
+</body>
+</html>
+]]></content:encoded>
+      <enclosure url="https://anomnia.github.io/asya-social-autopost/media/14366941939605138/379.mp4" length="1408169" type="video/mp4"/>
+    </item>
+    <item>
       <title>Алкогольная зависимость - рассказываю, как регрессия помогает в решении </title>
       <link>https://anomnia.github.io/asya-social-autopost/articles/378.html</link>
       <guid isPermaLink="false">378</guid>
