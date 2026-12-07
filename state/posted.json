@@ -591,5 +591,19 @@
     "dzen": {
       "done": true
     }
+  },
+  "387": {
+    "vk": {
+      "done": false,
+      "attempts": 1
+    },
+    "threads": {
+      "done": false,
+      "attempts": 1,
+      "published_ids": []
+    },
+    "dzen": {
+      "done": true
+    }
   }
 }
